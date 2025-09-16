@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Matematika | Bilangan dan Faktor</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div id="start-screen">
+            <h1>Latihan Matematika: Bilangan dan Faktor</h1>
+            <p>Disusun berdasarkan Kurikulum Cambridge Stage 7</p>
+            <div class="form-group">
+                <label for="student-name">Nama Siswa:</label>
+                <input type="text" id="student-name" placeholder="Masukkan nama lengkap Anda" required>
+            </div>
+            <div class="form-group">
+                <label for="student-class">Kelas:</label>
+                <input type="text" id="student-class" placeholder="Masukkan kelas Anda" required>
+            </div>
+            
+            <div class="instructions">
+                <h2>Petunjuk Pengerjaan</h2>
+                <ol>
+                    <li>Bacalah setiap soal dengan saksama sebelum memilih jawaban.</li>
+                    <li>Pilihlah satu jawaban yang paling tepat dari opsi yang tersedia.</li>
+                    <li>Tidak ada batasan waktu dalam mengerjakan kuis ini.</li>
+                    <li>Jika sudah siap, silakan klik tombol "Mulai Kuis".</li>
+                </ol>
+            </div>
+            <button id="start-btn">Mulai Kuis</button>
+        </div>
+
+        <div id="quiz-screen" class="hidden">
+            <div id="quiz-header">
+                <p>Pertanyaan <span id="question-number"></span> dari <span id="total-questions"></span></p>
+            </div>
+            <div id="question-container">
+                <p id="question-text">Isi Pertanyaan</p>
+            </div>
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+            <div id="hint-container">
+                <button id="hint-btn">Lihat Petunjuk</button>
+                <p id="hint-text" class="hidden">Isi petunjuk</p>
+            </div>
+            <div class="navigation-controls">
+                <button id="next-btn" class="hidden">Selanjutnya</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h2>Hasil Kuis</h2>
+            <p id="result-info"></p>
+            <h3 id="score-text"></h3>
+            <div id="summary-container">
+                <h4>Ringkasan Jawaban:</h4>
+                </div>
+            <button id="restart-btn">Kerjakan Ulang</button>
+        </div>
+    </div>
+</body>
+</html>
